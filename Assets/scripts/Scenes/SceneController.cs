@@ -106,6 +106,13 @@ public class SceneController : MonoBehaviour
 		if(preventTransition)
 			return;
 
+		if (scene == "Diner") {
+			clearForNext = true;
+			if (sceneParameter == "Desert 1") {
+				sceneParameter = "Desert 2";
+			}
+		}
+
 		lastQueuedSceneParameter = sceneParameter;
 		startTransition();
 	}
